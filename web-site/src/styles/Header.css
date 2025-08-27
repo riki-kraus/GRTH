@@ -1,0 +1,16 @@
+
+
+nav{
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+padding-left: 900px;
+}
+#logo
+{
+width: 60px;
+height: 60px;
+border-radius: 100%;
+padding-bottom: 10px;
+
+}
